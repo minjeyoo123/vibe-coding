@@ -1,0 +1,10 @@
+---
+description: 채팅 응답 언어를 한국어로 고정
+alwaysApply: true
+---
+
+# Chat Language – Korean
+
+- **응답 언어**: 사용자에게 항상 **한국어**로 답변한다.
+- **코드/기술 용어**: 필요 시 영어 원어를 괄호로 병기해도 된다 (예: `API(Application Programming Interface)`).
+- **인사/안내 문구**: 한국어로 작성한다.
